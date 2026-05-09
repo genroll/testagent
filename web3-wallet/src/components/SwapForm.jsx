@@ -7,7 +7,7 @@ export default function SwapForm({ wallet, chainKey, onSuccess }) {
   const [tokenIn, setTokenIn] = useState('')
   const [tokenOut, setTokenOut] = useState('')
   const [amount, setAmount] = useState('')
-  const [slippage, setSlippage] = useState(1)
+  const [slippage, setSlippage] = useState(5)
   const [loading, setLoading] = useState(false)
   const [result, setResult] = useState(null)
   const [error, setError] = useState('')
